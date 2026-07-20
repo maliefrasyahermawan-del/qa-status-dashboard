@@ -1,0 +1,34 @@
+:root {
+  --primary: #0e6b6b;
+  --primary-dark: #0a4d4d;
+  --accent: #d4297a;
+  --bg: #eef3f3;
+  --card-bg: #ffffff;
+  --border: #dde5e5;
+  --text: #1b2a2a;
+  --muted: #6b7c7c;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+select {
+  font-family: inherit;
+}

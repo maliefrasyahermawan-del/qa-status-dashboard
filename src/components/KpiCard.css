@@ -1,0 +1,40 @@
+.kpi-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 110px;
+  flex: 1;
+}
+
+.kpi-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+}
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.kpi-md .kpi-value {
+  font-size: 26px;
+}
+
+.kpi-sm .kpi-value {
+  font-size: 20px;
+}
+
+.kpi-sub {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
